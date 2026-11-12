@@ -72,11 +72,11 @@ layout: home
 **System Integrators**
 </div>
 
-| Starforge Systems | [https://starforgesystems.com](https://starforgesystems.com){:target="_blank"}
-| Build Redux  | [https://buildredux.com](https://buildredux.com){:target="_blank"}
 | Ironside Computers | [https://ironsidecomputers.com](https://ironsidecomputers.com){:target="_blank"}
+| Build Redux  | [https://buildredux.com](https://buildredux.com){:target="_blank"}
 | iBuyPower | [https://www.ibuypower.com](https://www.ibuypower.com){:target="_blank"}
 | CyberPowerPC | [https://www.cyberpowerpc.com](https://www.cyberpowerpc.com){:target="_blank"}
+| Starforge Systems | [https://starforgesystems.com](https://starforgesystems.com){:target="_blank"}
 | MainGear | [https://maingear.com](https://maingear.com){:target="_blank"}
 | Digital Storm | [https://www.digitalstorm.com](https://www.digitalstorm.com){:target="_blank"}
 | Origin PC | [https://www.originpc.com](https://www.originpc.com){:target="_blank"}
