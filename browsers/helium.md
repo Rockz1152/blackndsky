@@ -14,7 +14,7 @@ permalink: /helium
 
 > ### **Author's Note**
 >
-> _Helium is a privacy-focused web browser built with a minimalist approach to browsing and user control. No unnecessary telemetry, analytics, tracking, or bloat. Just a clean, straightforward browsing experience that puts privacy first with integrated uBlock Origin._
+> _Helium is a privacy-focused web browser built with a minimalist approach to browsing and user control based on Chromium. No unnecessary telemetry, analytics, tracking, or bloat. Just a clean, straightforward browsing experience with integrated uBlock Origin._
 
 ## Installation
 Windows
