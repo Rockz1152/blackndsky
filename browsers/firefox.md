@@ -7,7 +7,7 @@ permalink: /firefox
 [Mozilla Firefox]({{site.url}}/firefox){: .simple-pressed-button}
 [Waterfox]({{site.url}}/waterfox){: .simple-button}
 [Google Chrome]({{site.url}}/chrome){: .simple-button}
-[Microsoft Edge]({{site.url}}/edge){: .simple-button}
+[Helium]({{site.url}}/helium){: .simple-button}
 [uBlock Origin]({{site.url}}/ublock){: .simple-button}
 
 <sup>_Version 9/12/25_</sup>
