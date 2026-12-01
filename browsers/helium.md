@@ -30,21 +30,25 @@ macOS and Linux
 
 ----
 
-## Configuration
-- Open Helium and select "Use defaults" (Recommended)
-  - You can optionally select "Configure" if you wish to turn off any of the following:
+## Helium Setup
+- Open Helium and select `Use defaults` (Recommended)
+  - You can optionally select `Configure` if you wish to turn off any of the following:
   - Extension and browser updates
   - Quick search lists using "!"
   - uBlock Origin list updates
   - Automatic updates
   - Spell checking lists
-  - Click the three dots in the top right corner > Settings
+
+----
+
+## Configuration
+- Open Settings: Click the three dots in the top right corner > Settings
 - Privacy and security
   - Go to "Network and security"
-  - Enable "Global Privacy Control"
-  - Enable "Send a 'Do Not Track' signal with your browsing traffic
+  - Enable `Global Privacy Control`
+  - Enable `Send a 'Do Not Track` signal with your browsing traffic
 - On startup
-  - Set to "Continue where you left off"
+  - Set to `Continue where you left off`
 - Setup uBlock Origin
   - See the [uBlock Origin]({{site.url}}/ublock){:target="_blank"} article
 
@@ -53,6 +57,7 @@ macOS and Linux
 ## Appearance
 - Settings > Appearance and behavior
 - Choose a layout if you don't like the default
-- Use "Theme" to select Light/Dark mode and accent color
-- (Optional) Enable "Show home button"
-- Set "Bookmarks bar" to "Always show"
+- Use `Theme` to select Light/Dark mode and accent color
+- Enable `Show home button`
+- Set "Bookmarks bar" to `Always show`
+- Disable `Show tab groups in bookmarks bar`
