@@ -46,7 +46,7 @@ macOS and Linux
 - Privacy and security
   - Go to "Network and security"
   - Enable `Global Privacy Control`
-  - Enable `Send a 'Do Not Track` signal with your browsing traffic
+  - Enable `Send a "Do Not Track" signal with your browsing traffic`
 - On startup
   - Set to `Continue where you left off`
 - Setup uBlock Origin

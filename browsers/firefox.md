@@ -14,7 +14,7 @@ permalink: /firefox
 
 > ### **Author's Note**
 >
-> _Mozilla Firefox is recommended over Google Chrome and Microsoft Edge for its enhanced ad-blocking capabilities._
+> _Mozilla Firefox is recommended over Google Chrome for its enhanced ad-blocking capabilities._
 
 ## Installation
 
