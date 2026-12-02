@@ -38,19 +38,7 @@ macOS and Linux
   - uBlock Origin list updates
   - Automatic updates
   - Spell checking lists
-
-----
-
-## Configuration
-- Open Settings: Click the three dots in the top right corner > Settings
-- Privacy and security
-  - Go to "Network and security"
-  - Enable `Global Privacy Control`
-  - Enable `Send a "Do Not Track" signal with your browsing traffic`
-- On startup
-  - Set to `Continue where you left off`
-- Setup uBlock Origin
-  - See the [uBlock Origin]({{site.url}}/ublock){:target="_blank"} article
+- To open Settings, click the three dots in the top right corner > Settings
 
 ----
 
@@ -61,3 +49,14 @@ macOS and Linux
 - Enable `Show home button`
 - Set "Bookmarks bar" to `Always show`
 - Disable `Show tab groups in bookmarks bar`
+
+----
+
+## Configuration
+- Settings > Privacy and security
+  - Go to "Network and security"
+  - Enable `Global Privacy Control`
+  - Enable `Send a "Do Not Track" signal with your browsing traffic`
+- Settings > On startup
+  - Set to `Continue where you left off`
+- Setup uBlock Origin - See the [uBlock Origin]({{site.url}}/ublock){:target="_blank"} article
