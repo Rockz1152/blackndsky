@@ -33,7 +33,7 @@ I decided to go with Jekyll since Github Pages supports rendering it natively, w
 
 Install Ruby
 ```
-sudo apt install git ruby-full build-essential zlib1g-dev
+sudo apt install git ruby-full build-essential zlib1g-dev libssl-dev
 ```
 
 Configure Ruby
